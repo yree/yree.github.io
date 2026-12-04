@@ -3,5 +3,5 @@ author: Shantanu Mishra
 favicon: favicon.svg
 remote_theme: yree/mold
 footer_content: >
-  [Yree](https://yree.io) — [about](https://yree.io/about) — [github](https://github.com/yree)
+  [Yree](https://yree.io) — [about](https://yree.io/about) — [github](https://github.com/yree) — [contact](javascript:void(function(h){location='mailto:'+(h[2]?h[0]:'hello')+'@'+h.slice(-2).join('.')+'?subject='+encodeURIComponent(document.title)}(location.hostname.split('.'))))
 goat_counter: yree
