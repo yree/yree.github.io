@@ -14,7 +14,7 @@ This isn't a startup. There's no deck, no runway, no exit strategy. Just work I 
 
 If something here resonates with you — whether it's a tool you find useful, an idea worth discussing, or just a hello — I'd love to hear from you.
 
-Reach me at [shantanu@yree.io](mailto:shantanu@yree.io)
+Reach me by [email](javascript:void(location='mailto:shantanu@'+location.hostname.split('.').slice(-2).join('.')))
 
 &nbsp;
 
